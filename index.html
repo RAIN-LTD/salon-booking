@@ -1,28 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Salon staff schedule – RAIN LTD</title>
-<style>*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#161616;line-height:1.5}a{color:#6929c4}
-.top{background:#6929c4;color:#fff;padding:16px 0}.in{max-width:1020px;margin:auto;padding:0 24px}
-.banner{background:#f4f4f4;border-bottom:1px solid #ddd;font-size:14px;padding:8px 0}
-h1{font-size:36px;margin:26px 0 12px}.lede{font-size:18px;max-width:720px}
-.cols{display:grid;grid-template-columns:1fr 290px;gap:44px;margin:24px 0 52px}h2{font-size:21px;border-bottom:1px solid #c6c6c6;padding-bottom:8px}
-table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px 10px 0;border-bottom:1px solid #ddd}
-.btn{background:#6929c4;color:#fff;border:0;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
-.btn2{background:#fff;color:#161616;border:2px solid #161616;padding:8px 14px;font:inherit;cursor:pointer}
-input,select{padding:10px;border:2px solid #161616;font:inherit}label{font-weight:700;display:block;margin:16px 0 6px}
-.tag{font-weight:700;color:#6929c4}.side{border-top:4px solid #6929c4;padding-top:10px;font-size:15px}
-.foot{background:#f4f4f4;padding:30px 0;font-size:14px}:focus{outline:3px solid #ffdd00}
-@media(max-width:820px){.cols{grid-template-columns:1fr}h1{font-size:29px}}</style></head><body>
-<header class="top"><div class="in"><b>RAIN LTD</b> &nbsp; Salon Manager</div></header>
-<div class="banner"><div class="in"><b>DEMO</b> Demonstration only. Try the buttons — nothing is submitted.</div></div>
-<div class="in"><p style="font-size:14px"><a href="#">Home</a> › <a href="#">Services</a> › Salon staff schedule</p>
-<h1>Today's salon schedule</h1><p class="lede">See each stylist's day, move appointments, and send reminders. No double-booking.</p><div class="cols"><main><h2>Stylists today</h2><table><thead><tr><th>Stylist</th><th>Next client</th><th>Service</th><th>Chair</th><th></th></tr></thead><tbody id="t">
-<tr><td>Funmi</td><td>Adaeze O. · 10:00</td><td>Braids</td><td>2</td><td><button class="btn2" onclick="rem(this)">Send reminder</button></td></tr>
-<tr><td>Chidi</td><td>Mr Bello · 10:30</td><td>Haircut</td><td>1</td><td><button class="btn2" onclick="rem(this)">Send reminder</button></td></tr>
-<tr><td>Ngozi</td><td>Blessing N. · 11:00</td><td>Facial</td><td>3</td><td><button class="btn2" onclick="rem(this)">Send reminder</button></td></tr></tbody></table>
-<p id="m"></p><h2>Add walk-in</h2><label>Client name</label><input id="n"><label>Stylist</label><select id="s"><option>Funmi</option><option>Chidi</option><option>Ngozi</option></select>
-<p><button class="btn" onclick="add()">Add to schedule</button></p>
-<script>function rem(b){{b.textContent='Reminder sent';b.disabled=true}}
-function add(){{const n=document.getElementById('n').value.trim();if(!n)return;document.getElementById('t').innerHTML+='<tr><td>'+document.getElementById('s').value+'</td><td>'+n+' · Walk-in</td><td>To confirm</td><td>—</td><td><span class="tag">Added</span></td></tr>'}}</script></main>
-<aside class="side"><h2 style="border:0">About this service</h2><p>Staff rota, chair allocation, walk-ins and WhatsApp reminders.</p>
-<p><b>For businesses</b><br>Set up from US$99. Server hosting and other external services are charged separately at cost.</p>
-<p><b>Contact</b><br><a href="mailto:kevin.carter@gragra.com.ng">kevin.carter@gragra.com.ng</a></p></aside></div></div>
-<footer class="foot"><div class="in">Accessibility · Privacy · Terms · Contact<br><br>RAIN LTD</div></footer></body></html>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Salon deposits and repeat clients – RAIN LTD demo</title><style>*{box-sizing:border-box}body{margin:0;font-family:Arial;color:#161616}.side{position:fixed;left:0;top:0;bottom:0;width:220px;background:#161616;color:#fff;padding:24px}.side a{color:#c6c6c6;display:block;padding:10px 0;text-decoration:none}main{margin-left:220px;padding:32px;max-width:900px}table{width:100%;border-collapse:collapse}th,td{padding:11px;border-bottom:1px solid #ddd;text-align:left}.btn{background:#6929c4;color:#fff;border:0;padding:11px 18px;font-weight:700;cursor:pointer}input,select{padding:10px;border:1px solid #8d8d8d}@media(max-width:700px){.side{position:static;width:auto}main{margin:0}}</style></head><body><div class=side><b>RAIN LTD</b><p>Salon Manager</p><a href=#>Today</a><a href=#>Clients</a><a href=#>Deposits</a><a href=#>Staff</a></div><main>
+<h1>Today: deposits first, no-shows down</h1><p>Clients pay a deposit by transfer to hold a stylist. Unpaid slots release automatically.</p>
+<table><tr><th>Time</th><th>Client</th><th>Service / stylist</th><th>Deposit</th><th>History</th></tr>
+<tr><td>10:00</td><td>Adaeze O.</td><td>Braids · Funmi (3h)</td><td><b>₦10,000 paid</b></td><td>6th visit</td></tr>
+<tr><td>11:00</td><td>Blessing N.</td><td>Facial · Ngozi</td><td>₦5,000 pending</td><td>New</td></tr>
+<tr><td>13:00</td><td>Mrs Eze</td><td>Colour · Funmi</td><td><b>₦15,000 paid</b></td><td>Last: balayage</td></tr></table>
+<p><button class=btn onclick="this.textContent='WhatsApp reminder sent to pending clients'">Remind unpaid clients</button></p>
+<p>Walk-in? Add name and the system finds the first free stylist without double-booking.</p></main><footer style='padding:24px;font:14px Arial;color:#555'>Demo only — effect showcase. Final system customised to your business. From US$99; server/external services separate. kevin.carter@gragra.com.ng</footer></body></html>
